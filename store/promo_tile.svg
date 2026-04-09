@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#020617"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="440" height="280" fill="url(#bg)"/>
+  
+  <!-- Subtle radar rings in background -->
+  <circle cx="340" cy="140" r="120" fill="none" stroke="#1e3a5f" stroke-width="1" opacity="0.3"/>
+  <circle cx="340" cy="140" r="85" fill="none" stroke="#1e3a5f" stroke-width="1" opacity="0.25"/>
+  <circle cx="340" cy="140" r="50" fill="none" stroke="#1e3a5f" stroke-width="1" opacity="0.2"/>
+  
+  <!-- Dots on radar -->
+  <circle cx="340" cy="55" r="8" fill="#4ade80" filter="url(#glow)"/>
+  <circle cx="410" cy="110" r="6" fill="#fbbf24" filter="url(#glow)"/>
+  <circle cx="290" cy="200" r="7" fill="#f87171" filter="url(#glow)"/>
+  <circle cx="395" cy="210" r="5" fill="#a78bfa" filter="url(#glow)"/>
+  <circle cx="340" cy="140" r="5" fill="#3b82f6" filter="url(#glow)"/>
+  <circle cx="340" cy="140" r="2.5" fill="#fff"/>
+  
+  <!-- Sweep line -->
+  <line x1="340" y1="140" x2="410" y2="75" stroke="#93c5fd" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
+  
+  <!-- Text - left side -->
+  <text x="30" y="100" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="28" fill="#e6edf3" font-weight="700">Localhost</text>
+  <text x="30" y="135" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="28" fill="#e6edf3" font-weight="700">Port Dashboard</text>
+  
+  <text x="30" y="170" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">Monitor all your dev servers</text>
+  <text x="30" y="188" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">in one click.</text>
+  
+  <!-- Feature pills -->
+  <rect x="30" y="210" width="72" height="24" rx="12" fill="#22c55e" opacity="0.15"/>
+  <text x="66" y="226" text-anchor="middle" font-family="monospace" font-size="11" fill="#4ade80">:3000</text>
+  
+  <rect x="110" y="210" width="72" height="24" rx="12" fill="#f59e0b" opacity="0.15"/>
+  <text x="146" y="226" text-anchor="middle" font-family="monospace" font-size="11" fill="#fbbf24">:8080</text>
+  
+  <rect x="190" y="210" width="72" height="24" rx="12" fill="#8b5cf6" opacity="0.15"/>
+  <text x="226" y="226" text-anchor="middle" font-family="monospace" font-size="11" fill="#a78bfa">:5173</text>
+  
+  <!-- Subtle border -->
+  <rect width="440" height="280" fill="none" stroke="#1e3a5f" stroke-width="1" rx="8"/>
+</svg>

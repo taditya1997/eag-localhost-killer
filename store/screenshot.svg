@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <defs>
+    <linearGradient id="bgS" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#020617"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="8" stdDeviation="20" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="dotglow">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1280" height="800" fill="url(#bgS)"/>
+  
+  <!-- Decorative dots scattered -->
+  <circle cx="100" cy="200" r="4" fill="#3b82f6" opacity="0.15"/>
+  <circle cx="200" cy="600" r="3" fill="#22c55e" opacity="0.1"/>
+  <circle cx="1100" cy="150" r="5" fill="#f59e0b" opacity="0.1"/>
+  <circle cx="1000" cy="650" r="3" fill="#8b5cf6" opacity="0.12"/>
+  
+  <!-- Extension popup - centered, with shadow -->
+  <g transform="translate(440, 80)" filter="url(#shadow)">
+    <!-- Popup container -->
+    <rect width="400" height="560" rx="12" fill="#0d1117"/>
+    
+    <!-- Header -->
+    <rect width="400" height="48" rx="12" fill="#161b22"/>
+    <rect y="36" width="400" height="12" fill="#161b22"/>
+    
+    <!-- Logo circle -->
+    <circle cx="28" cy="24" r="10" fill="#58a6ff" opacity="0.3"/>
+    <circle cx="28" cy="24" r="5" fill="#58a6ff"/>
+    
+    <text x="46" y="29" font-family="-apple-system, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="600">Port Dashboard</text>
+    
+    <!-- Status dot -->
+    <circle cx="348" cy="24" r="4" fill="#3fb950"/>
+    
+    <!-- Refresh button -->
+    <rect x="362" y="14" width="24" height="20" rx="4" fill="none" stroke="#30363d" stroke-width="1"/>
+    <text x="374" y="28" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8b949e">↻</text>
+    
+    <!-- Divider -->
+    <line x1="0" y1="48" x2="400" y2="48" stroke="#30363d" stroke-width="1"/>
+    
+    <!-- Port Card 1 - :3000 -->
+    <g transform="translate(12, 60)">
+      <rect width="376" height="80" rx="8" fill="#1c2333" stroke="#30363d" stroke-width="1"/>
+      <rect width="3" height="80" rx="1.5" fill="#3fb950"/>
+      
+      <text x="16" y="30" font-family="monospace" font-size="22" fill="#e6edf3" font-weight="700">:3000</text>
+      <text x="16" y="48" font-family="-apple-system, sans-serif" font-size="12" fill="#58a6ff" font-weight="500">cosmic-web</text>
+      
+      <rect x="16" y="56" width="36" height="16" rx="3" fill="#0d1117"/>
+      <text x="34" y="67" text-anchor="middle" font-family="monospace" font-size="9" fill="#6e7681">node</text>
+      
+      <text x="60" y="67" font-family="sans-serif" font-size="9" fill="#6e7681">⏱ 2d 8h</text>
+      
+      <!-- Open button -->
+      <rect x="260" y="25" width="50" height="28" rx="6" fill="#3fb95022" stroke="#3fb95044" stroke-width="1"/>
+      <text x="285" y="43" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#3fb950" font-weight="500">Open</text>
+      
+      <!-- Kill button -->
+      <rect x="316" y="25" width="46" height="28" rx="6" fill="#f8514922" stroke="#f8514944" stroke-width="1"/>
+      <text x="339" y="43" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#f85149" font-weight="500">Kill</text>
+    </g>
+    
+    <!-- Port Card 2 - :8081 -->
+    <g transform="translate(12, 148)">
+      <rect width="376" height="80" rx="8" fill="#1c2333" stroke="#30363d" stroke-width="1"/>
+      <rect width="3" height="80" rx="1.5" fill="#3fb950"/>
+      
+      <text x="16" y="30" font-family="monospace" font-size="22" fill="#e6edf3" font-weight="700">:8081</text>
+      <text x="16" y="48" font-family="-apple-system, sans-serif" font-size="12" fill="#58a6ff" font-weight="500">Tradex</text>
+      
+      <rect x="16" y="56" width="36" height="16" rx="3" fill="#0d1117"/>
+      <text x="34" y="67" text-anchor="middle" font-family="monospace" font-size="9" fill="#6e7681">node</text>
+      
+      <text x="60" y="67" font-family="sans-serif" font-size="9" fill="#6e7681">⏱ 12d 5h</text>
+      
+      <rect x="260" y="25" width="50" height="28" rx="6" fill="#3fb95022" stroke="#3fb95044" stroke-width="1"/>
+      <text x="285" y="43" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#3fb950" font-weight="500">Open</text>
+      
+      <rect x="316" y="25" width="46" height="28" rx="6" fill="#f8514922" stroke="#f8514944" stroke-width="1"/>
+      <text x="339" y="43" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#f85149" font-weight="500">Kill</text>
+    </g>
+    
+    <!-- Port Card 3 - :5173 -->
+    <g transform="translate(12, 236)">
+      <rect width="376" height="80" rx="8" fill="#1c2333" stroke="#30363d" stroke-width="1"/>
+      <rect width="3" height="80" rx="1.5" fill="#f59e0b"/>
+      
+      <text x="16" y="30" font-family="monospace" font-size="22" fill="#e6edf3" font-weight="700">:5173</text>
+      <text x="16" y="48" font-family="-apple-system, sans-serif" font-size="12" fill="#58a6ff" font-weight="500">vite-dashboard</text>
+      
+      <rect x="16" y="56" width="48" height="16" rx="3" fill="#0d1117"/>
+      <text x="40" y="67" text-anchor="middle" font-family="monospace" font-size="9" fill="#6e7681">python</text>
+      
+      <text x="72" y="67" font-family="sans-serif" font-size="9" fill="#6e7681">⏱ 45m</text>
+      
+      <rect x="260" y="25" width="50" height="28" rx="6" fill="#3fb95022" stroke="#3fb95044" stroke-width="1"/>
+      <text x="285" y="43" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#3fb950" font-weight="500">Open</text>
+      
+      <rect x="316" y="25" width="46" height="28" rx="6" fill="#f8514922" stroke="#f8514944" stroke-width="1"/>
+      <text x="339" y="43" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#f85149" font-weight="500">Kill</text>
+    </g>
+    
+    <!-- Port Card 4 - :8080 -->
+    <g transform="translate(12, 324)">
+      <rect width="376" height="80" rx="8" fill="#1c2333" stroke="#30363d" stroke-width="1"/>
+      <rect width="3" height="80" rx="1.5" fill="#6366f1"/>
+      
+      <text x="16" y="30" font-family="monospace" font-size="22" fill="#e6edf3" font-weight="700">:8080</text>
+      <text x="16" y="48" font-family="-apple-system, sans-serif" font-size="12" fill="#58a6ff" font-weight="500">api-gateway</text>
+      
+      <rect x="16" y="56" width="28" height="16" rx="3" fill="#0d1117"/>
+      <text x="30" y="67" text-anchor="middle" font-family="monospace" font-size="9" fill="#6e7681">go</text>
+      
+      <text x="52" y="67" font-family="sans-serif" font-size="9" fill="#6e7681">⏱ 1h 22m</text>
+      
+      <rect x="260" y="25" width="50" height="28" rx="6" fill="#3fb95022" stroke="#3fb95044" stroke-width="1"/>
+      <text x="285" y="43" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#3fb950" font-weight="500">Open</text>
+      
+      <rect x="316" y="25" width="46" height="28" rx="6" fill="#f8514922" stroke="#f8514944" stroke-width="1"/>
+      <text x="339" y="43" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#f85149" font-weight="500">Kill</text>
+    </g>
+    
+    <!-- Port Card 5 - :4200 -->
+    <g transform="translate(12, 412)">
+      <rect width="376" height="80" rx="8" fill="#1c2333" stroke="#30363d" stroke-width="1"/>
+      <rect width="3" height="80" rx="1.5" fill="#ef4444"/>
+      
+      <text x="16" y="30" font-family="monospace" font-size="22" fill="#e6edf3" font-weight="700">:4200</text>
+      <text x="16" y="48" font-family="-apple-system, sans-serif" font-size="12" fill="#58a6ff" font-weight="500">angular-admin</text>
+      
+      <rect x="16" y="56" width="36" height="16" rx="3" fill="#0d1117"/>
+      <text x="34" y="67" text-anchor="middle" font-family="monospace" font-size="9" fill="#6e7681">node</text>
+      
+      <text x="60" y="67" font-family="sans-serif" font-size="9" fill="#6e7681">⏱ 3h 10m</text>
+      
+      <rect x="260" y="25" width="50" height="28" rx="6" fill="#3fb95022" stroke="#3fb95044" stroke-width="1"/>
+      <text x="285" y="43" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#3fb950" font-weight="500">Open</text>
+      
+      <rect x="316" y="25" width="46" height="28" rx="6" fill="#f8514922" stroke="#f8514944" stroke-width="1"/>
+      <text x="339" y="43" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#f85149" font-weight="500">Kill</text>
+    </g>
+    
+    <!-- Footer -->
+    <line x1="0" y1="510" x2="400" y2="510" stroke="#30363d" stroke-width="1"/>
+    <text x="155" y="535" font-family="-apple-system, sans-serif" font-size="11" fill="#6e7681">5 ports</text>
+    <text x="188" y="535" font-family="-apple-system, sans-serif" font-size="11" fill="#30363d">·</text>
+    <text x="198" y="535" font-family="-apple-system, sans-serif" font-size="11" fill="#6e7681">127.0.0.1:9384</text>
+  </g>
+  
+  <!-- Title text below popup -->
+  <text x="640" y="700" text-anchor="middle" font-family="-apple-system, Helvetica, sans-serif" font-size="32" fill="#e6edf3" font-weight="700">All your dev servers. One click away.</text>
+  <text x="640" y="740" text-anchor="middle" font-family="-apple-system, Helvetica, sans-serif" font-size="18" fill="#8b949e">Zero dependencies. Zero network calls. 100% local.</text>
+</svg>

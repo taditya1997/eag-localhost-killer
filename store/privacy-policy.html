@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Localhost Port Dashboard</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; color: #e6edf3; background: #0d1117; line-height: 1.7; }
+    h1 { font-size: 28px; margin-bottom: 8px; }
+    h2 { font-size: 20px; margin-top: 32px; color: #58a6ff; }
+    p, li { font-size: 15px; color: #c9d1d9; }
+    .date { color: #8b949e; font-size: 14px; margin-bottom: 32px; }
+    a { color: #58a6ff; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="date">Localhost Port Dashboard — Last updated: April 9, 2026</p>
+
+  <h2>Overview</h2>
+  <p>Localhost Port Dashboard is a browser extension that monitors locally running development servers on your machine. Your privacy is fundamental to how this extension is built.</p>
+
+  <h2>Data Collection</h2>
+  <p><strong>We collect no data.</strong> Specifically:</p>
+  <ul>
+    <li>No personal information is collected</li>
+    <li>No browsing history is accessed or stored</li>
+    <li>No analytics or tracking scripts are included</li>
+    <li>No telemetry of any kind is sent</li>
+    <li>No cookies are used</li>
+  </ul>
+
+  <h2>Network Communication</h2>
+  <p>The extension communicates <strong>only</strong> with a companion server running on your local machine at <code>127.0.0.1:9384</code>. This is the loopback address — traffic never leaves your computer.</p>
+  <p>The extension makes no requests to any external server, API, or third-party service.</p>
+
+  <h2>Permissions</h2>
+  <p>The extension requests a single permission:</p>
+  <ul>
+    <li><strong>host_permissions for http://127.0.0.1:9384/*</strong> — Required to communicate with the local companion server. This permission is scoped exclusively to your localhost.</li>
+  </ul>
+
+  <h2>Data Storage</h2>
+  <p>The extension stores no data in Chrome storage, local storage, or any other persistent storage mechanism. All information is fetched live from the companion server each time the popup is opened.</p>
+
+  <h2>Third-Party Services</h2>
+  <p>This extension uses no third-party services, libraries, or SDKs.</p>
+
+  <h2>Source Code</h2>
+  <p>The extension and companion server are open source and fully auditable. The companion server uses zero npm dependencies — only Node.js built-in modules.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>If this policy is updated, the changes will be reflected on this page with an updated date.</p>
+
+  <h2>Contact</h2>
+  <p>For questions about this privacy policy, open an issue on the project's GitHub repository.</p>
+</body>
+</html>
